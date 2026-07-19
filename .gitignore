@@ -1,0 +1,21 @@
+# Model weights (large binaries — download separately, see README)
+model/*.weights
+model/*.h5
+model/recognition/*.h5
+
+# Generated audio
+play/*.mp3
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

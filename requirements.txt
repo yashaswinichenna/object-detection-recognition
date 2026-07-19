@@ -1,0 +1,5 @@
+numpy>=1.21.0
+opencv-python>=4.5.0
+gTTS>=2.3.0
+playsound==1.2.2
+tensorflow>=2.9.0
